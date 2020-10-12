@@ -1,1 +1,1 @@
-Welcome to the brainlit wiki!
+This is Jacopo's wiki for sprint1 ([Issue#91](https://github.com/neurodata/brainlit/issues/91))
