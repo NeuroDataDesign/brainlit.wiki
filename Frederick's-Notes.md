@@ -14,6 +14,6 @@ Otsu Segmentation:
 
 [![labels-matplotlib-plots.png](https://i.postimg.cc/tTjp8f4S/labels-matplotlib-plots.png)](https://postimg.cc/d74by5dr)
 
-We can roughly see how each of the segmentations look, but it's difficult to assess what they are doing without the original image as a reference.
+We can roughly see how each of the segmentations look, but it's difficult to assess the performance without the original image as a reference.
 
 ## 9/
