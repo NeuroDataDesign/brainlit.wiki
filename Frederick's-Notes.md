@@ -2,13 +2,9 @@
 
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
-Otsu Segmentation, "Birds-Eye View":
+Otsu Segmentation:
 
-[![otsu-labels-napari.png](https://i.postimg.cc/rsNgydcX/otsu-labels-napari.png)](https://postimg.cc/wR3D0j70)
-
-Otsu Segmentation, "Sidelong View":
-
-[![otsu-labels-napari2.png](https://i.postimg.cc/bYmtPHfY/otsu-labels-napari2.png)](https://postimg.cc/bd2JHnv4)
+[![otsu-labels-napari3.png](https://i.postimg.cc/tgGKg6G7/otsu-labels-napari3.png)](https://postimg.cc/JsK66GnW)
 
 ## 10/01/2020 - Plotting Segmentation Labels in matplotlib3D:
 
