@@ -6,9 +6,9 @@ Otsu Segmentation:
 
 [![otsu-labels-napari3.png](https://i.postimg.cc/tgGKg6G7/otsu-labels-napari3.png)](https://postimg.cc/JsK66GnW)
 
-The following line transforms the label outputs into a format that can be plotted using napari: 
+- The following line transforms the label outputs into a format that can be plotted using napari: 
 
-`labels_plot = np.transpose(np.nonzero(labels))`
+- `labels_plot = np.transpose(np.nonzero(labels))`
 
 ## 10/01/2020 - Plotting Segmentation Labels in matplotlib3D:
 
