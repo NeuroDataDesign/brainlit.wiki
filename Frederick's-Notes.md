@@ -16,4 +16,4 @@ Otsu Segmentation:
 
 We can roughly see how each of the segmentations look, but it's difficult to assess the performance without the original image as a reference.
 
-## 9/
+## 9/28/2020
