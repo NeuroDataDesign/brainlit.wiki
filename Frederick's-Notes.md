@@ -18,9 +18,9 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
 
 - Import the function `from pyVaa3d.vaa3dWrapper import runVaa3dPlugin`
 
-- So far the function supports the following input types:
+- The `runVaa3dPlugin` function takes in an `infile` name, the name of the specific Vaa3D plugin to run, and the specific function within the plugin. So far the `runVaa3dPlugin` function appears to the following input types (list ongoing): `.tif` files, `.swc` files
 
-- 
+- When importing, the terminal will prompt the user to enter the path of the executable `start_vaa3d.sh`. Note that on Windows, the file is actually `vaa3d_msvc.exe`, located inside the `Vaa3D_V3.447_Windows_MSVC_64bit` directory.
 
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
