@@ -1,5 +1,15 @@
 # Running Algorithms
 
+## 10/17/2020 - Vaa3D installation process - ongoing
+
+Vaa3D is an application built in C++ that can perform neuron segmentation on input `.swc` files. However, since we are downloading brains from an Amazon S3 instance, using the application locally proves to be a challenge. As such, I am resorting to using a Python Wrapper for Vaa3D so that we can run the application via a Python script.
+
+### Installation process:
+
+- Download the Windows64 release version of [Vaa3D](https://github.com/Vaa3D/release/releases/tag/v3.601)
+
+- Follow the installation instructions [here](https://github.com/ajkswamy/pyVaa3d/blob/master/INSTALL.md)
+
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
 Otsu Segmentation:
