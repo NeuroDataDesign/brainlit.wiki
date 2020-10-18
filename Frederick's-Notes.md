@@ -2,7 +2,7 @@
 
 ## 10/17/2020 - Vaa3D - ongoing
 
-Vaa3D is an application built in C++ that can perform neuron tracing and segmentation on input `.swc` files. However, since we are downloading brains from an Amazon S3 instance, using the application locally proves to be a challenge. As such, I am resorting to using a Python Wrapper for Vaa3D so that we can run the plugin via a Python script.
+Vaa3D is an application built in C++ that can perform neuron tracing and segmentation on input image files. However, since we are downloading brains from an Amazon S3 instance, using the application locally proves to be a challenge. As such, I am resorting to using a Python Wrapper for Vaa3D so that we can run the plugin via a Python script.
 
 ### Installation process:
 
@@ -13,6 +13,14 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
 - Activate the Brainlit environment, `cd` into the pyVaa3D directory, and `pip install -e .`
 
 - Note that the original instructions are [here](https://github.com/ajkswamy/pyVaa3d/blob/master/INSTALL.md)
+
+### Some notes on running via Python (ONGOING):
+
+- Import the function `from pyVaa3d.vaa3dWrapper import runVaa3dPlugin`
+
+- So far the function supports the following input types:
+
+- 
 
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
