@@ -121,6 +121,30 @@ Either 2D_CNN_5_layers or 2D_CNN_6_layers can be used.
 **Trained model file: **caffenet_train_iter_130000.caffemodel
 **Database mean file:** imagenet_mean.binaryproto
  
+
+## DeepNeuron Mouselight Experiment Plan (in progress)
+
+**TL;DR** We want to compare DeepNeuron’s performance on the Mouselight data to the performance of a baseline segmentation model on the Mouselight data.
+
+Tommy’s [poster](https://neurodata.io/talks/mouselight/TTA2_Athey_Thomas_pdf.pdf) for reference.
+
+This experiment will be modeled off of the above poster, except we will replace the state of the art algorithm shown there with DeepNeuron. This experiment will return a ROC curve like the one shown in the poster.
+
+### Steps to do this:
+
+#### 0.5. Load the benchmarking data provided by Tommy 
+#### 1. Build a logistic classifier in the Algorithms module of Brainlit
+This will be a baseline segmentation model, whose input is the voxel’s intensity
+
+#### 1.5 Optional: Build a multilayer perceptron class in the Algorithms module of Brainlit
+Work with Fredrick, Alisha, and Chenyang to coordinate who wants to do this
+
+#### 2. Test the logistic classifier (and multilayer perceptron) on Brainlit benchmarking data 
+#### 3. Run DeepNeuron on the Brainlit data
+Still need to decide which module.  Maybe 1 (neurite detection) or 2 (neurite connection)? 
+
+#### 4. Generate a ROC curve
+
  
  
  
