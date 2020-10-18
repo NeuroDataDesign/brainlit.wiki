@@ -132,7 +132,9 @@ This experiment will be modeled off of the above poster, except we will replace 
 
 ### Steps to do this:
 
-#### 0.5. Load the benchmarking data provided by Tommy 
+
+#### 0. Load the benchmarking data provided by Tommy 
+#### 0.5 [Data Preprocessing](#data-preprocessing-steps)
 #### 1. Build a logistic classifier in the Algorithms module of Brainlit
 This will be a baseline segmentation model, whose input is the voxel’s intensity
 
@@ -144,6 +146,18 @@ Work with Fredrick, Alisha, and Chenyang to coordinate who wants to do this
 Still need to decide which module.  Maybe 1 (neurite detection) or 2 (neurite connection)? 
 
 #### 4. Generate a ROC curve
+
+
+## Data Preprocessing Steps
+
+* 4 subvolumes are removed due to trace inalignment
+* Subvolumes are separated randomly into a training set of size 38, a validation set of size 4, and a testing set of size 4
+
+To convert traces into image segmentations:
+* For points, we fill in the nearest voxel
+* For edges: fill using the Bresenham algorithm 
+* We fill in voxels within 1µm of previously filled voxels
+
 
  
  
