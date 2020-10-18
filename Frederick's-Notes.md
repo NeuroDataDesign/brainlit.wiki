@@ -6,7 +6,7 @@ Vaa3D is an application built in C++ that can perform neuron segmentation on inp
 
 ### Installation process:
 
-- Download the Windows64 release version of [Vaa3D](https://github.com/Vaa3D/release/releases/tag/v3.601)
+- Download the Windows64 release version of [Vaa3D v3.447](https://github.com/Vaa3D/release/releases/tag/v3.447)
 
 - Clone the [pyVaa3D](https://github.com/ajkswamy/pyVaa3d) plugin repository
 
