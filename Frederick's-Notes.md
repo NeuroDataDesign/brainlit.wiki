@@ -50,3 +50,14 @@ GMM seg foreground sum:  283319
 GMM seg total labels:  3442951
 ```
 We can see that the labels returned are of the size `151 x 151 x 151`, which is the volume of the sample image that we ran the demo on. At each index, it is either a 0 or a 1, which is either background or foreground.
+
+# PyTest Notes
+
+## 10/03/2020 - Unit test to check for label size
+
+It follows that the labels returned by a segmentation algorithm should always span the volume of the input image. As such, I wrote a unit test to check for the length of the label vector returned. The output is seen below:
+
+[![pytest-10-3.png](https://i.postimg.cc/YqFS4S8w/pytest-10-3.png)](https://postimg.cc/kBnCzqkj)
+
+The test passed however there are a few warnings. These are related to module versions being out-of-date or possibly deprecated, but the code still functions. This may be a result of using a Python 3.7 environment instead of 3.8. The Napari warning might be easily solvable, will look into it later.
+
