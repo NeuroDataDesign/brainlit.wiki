@@ -49,3 +49,4 @@ Otsu seg total labels:  3442951
 GMM seg foreground sum:  283319
 GMM seg total labels:  3442951
 ```
+We can see that the labels returned are of the size `151 x 151 x 151`, which is the volume of the sample image that we ran the demo on. At each index, it is either a 0 or a 1, which is either background or foreground.
