@@ -41,14 +41,11 @@ We can roughly see how each of the segmentations look, but it's difficult to ass
 ## 9/28/2020
 
 Did some investigative work, I was able to run some of the segmentation algorithms in the `adaptive_thresh.py` file. Here are the labeling results:
-`FM seg foreground sum:  21209`
-
-`FM seg total labels:  3442951`
-
-`Otsu seg foreground sum:  28690`
-
-`Otsu seg total labels:  3442951`
-
-`GMM seg foreground sum:  283319`
-
-`GMM seg total labels:  3442951`
+```
+FM seg foreground sum:  21209
+FM seg total labels:  3442951
+Otsu seg foreground sum:  28690
+Otsu seg total labels:  3442951
+GMM seg foreground sum:  283319
+GMM seg total labels:  3442951
+```
