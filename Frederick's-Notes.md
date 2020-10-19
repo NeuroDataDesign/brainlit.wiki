@@ -21,7 +21,7 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
 
 - If it loads correctly, the Python terminal should look something like this:
 [![vaa3d-executable-located.png](https://i.postimg.cc/LsrYK2wD/vaa3d-executable-located.png)](https://postimg.cc/mcy27fb1)
-
+  Note that the highlighted portion is a user input.
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
 Otsu Segmentation:
