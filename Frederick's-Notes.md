@@ -1,5 +1,9 @@
 # Running Algorithms
 
+## 10/20/2020 - Converting to `.tif` files
+
+[scikit-image imsave](https://scikit-image.org/docs/dev/api/skimage.io.html#skimage.io.imsave)
+
 ## 10/17/2020 - Vaa3D - ongoing
 
 Vaa3D is an application built in C++ that can perform neuron tracing and segmentation on input image files. However, since we are downloading brains from an Amazon S3 instance, using the application locally proves to be a challenge. As such, I am resorting to using a Python Wrapper for Vaa3D so that we can run the plugin via a Python script.
