@@ -67,4 +67,5 @@
 
 **Notes on Jovo's Paper**
 
+https://docs.google.com/document/d/1AUItU_9Jz7hPW7nAraoDzFMputQDdXSnx9vnfS5nnFw/edit?usp=sharing
 
