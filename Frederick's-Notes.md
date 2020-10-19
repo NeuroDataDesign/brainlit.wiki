@@ -19,6 +19,9 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
 
 - When importing this function, the terminal will prompt the user to enter the path to the executable `start_vaa3d.sh`. Note that on Windows, the file is actually `vaa3d_msvc.exe`, located inside the `C:Users\...\Vaa3D_V3.447_Windows_MSVC_64bit\` directory.
 
+- If it loads correctly, the Python terminal should look something like this:
+[![vaa3d-executable-located.png](https://i.postimg.cc/LsrYK2wD/vaa3d-executable-located.png)](https://postimg.cc/mcy27fb1)
+
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
 Otsu Segmentation:
