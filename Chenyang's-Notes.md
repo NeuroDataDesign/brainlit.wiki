@@ -1,0 +1,1 @@
+Picture notes for 10-19-2020 presentation
