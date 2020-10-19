@@ -11,7 +11,7 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
 - Activate the Brainlit `conda` environment, `cd` into the pyVaa3D directory, and `pip install -e .`
 - Note that the original instructions are [here](https://github.com/ajkswamy/pyVaa3d/blob/master/INSTALL.md)
 
-### Some notes on running via Python (ONGOING):
+### Running Vaa3D plugin through Python (ONGOING):
 
 - Import the method`from pyVaa3d.vaa3dWrapper import runVaa3dPlugin`
 
