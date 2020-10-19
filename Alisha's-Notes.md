@@ -1,0 +1,70 @@
+# Week of 10/12/19
+
+**Meeting Notes - Troubleshoot C++ Plugin**
+
+* Cmake - make output
+* Normal make - type on
+* Issue - diff version of Qt 
+* You need to use version of Qt - whatever compiler ur using needs to be version ur compiling of Qt
+  * VScode 2015 \
+  * VS2008
+  * Mingw
+    * Suite of compilers u can download
+    * Gcc can compile c++ 
+    * Contains C compilers, fortran compilers etc
+    * Trying to use an old version 
+  * Qt - gui handles 
+    * It wants old version of Qt
+    * Im looking at source of old versions
+    * Build it into binary (executable) - it needs 
+  * Change version number???
+  * Build from scratch
+  * Gcc 4.4
+
+**Notes on Plugin Process - Windows Version** 
+1. Download Vaa3D for windows 
+    * https://alleninstitute.org/what-we-do/brain-science/research/products-tools/vaa3d/
+    * Release: Vaa3D_V3.601_Windows_MSVC_64bit.zip
+2. Create a windows virtual environment and 
+    * python -m venv env
+    * source env/bin/active
+    * .\env\Scripts\activate
+3. Download Qt 4.7.1
+4. Put file in C:\Users\chsha\OneDrive\Documents\Alisha\Vaa3D\pnr-master\pnr-master\pnr-vaa3d>
+5. Process to Make:
+    * C:\Qt\4.7.1\bin\qmake Advantra.pro
+    * C:\MinGW\msys\1.0\bin\make
+6. Error
+   * Error: WARNING: Failure to find: ..\..\..\..\v3d_external\v3d_main\basic_c_fun\v3d_message.cpp
+   * Change: move v3d_external file to right spot
+7. Download make for mingw
+8. Add g++ file path into environment path (C:\MinGW\bin)
+9. Download boost and put it in with the app
+    * Download from here https://www.boost.org/users/download/
+    * Unzip and keep items in pnr-vaa3d folder
+    * ..\..\..\..\v3d_external\v3d_main\basic_c_fun/INeuronAssembler.h:
+        * Error: #include <boost/container/flat_map.hpp>
+        * Change: #include <../../../Vaa3D/pnr-master/pnr-master/pnr-vaa3d/boost/container/flat_map.hpp>
+10. Error
+    * Error: ..\..\..\..\v3d_external\v3d_main\basic_c_fun/IPMain4NeuronAssembler.h
+    * Change:  #include "v3d_core.h" to #include "../../../../v3d_external/v3d_main/v3d/v3d_core.h"
+11. Error
+    * Error: ../../../../v3d_external/v3d_main/basic_c_fun/../v3d/../basic_c_fun/stackutil.h:64:10: fatal error: 'tiffio.h' file not found
+    * Change: #include "tiffio.h" becomes #include "../../../../v3d_external/matlab_io_basicdatatype/tiffio.h"
+12. Error
+    * Error: ../../../../v3d_external/v3d_main/basic_c_fun/../v3d/../cellseg/../v3d/template_matching_cellseg_dialog.h:49:10: fatal error: 'ui_template_matching_cellseg.h' file not found
+    * Current change:
+       * Remove these from v3d_main/basic_c_fun/v3d_interface.h
+       * ///#include "INeuronAssembler.h"
+       * //#include "IPMain4NeuronAssembler.h"
+       * Might backfire we shall see
+13. Error
+    * g++.exe: error: ........v3d_externalv3d_mainbasic_c_funv3d_message.cpp: No such file or directory, g++.exe: fatal error: no input files
+    * Change
+        * Tried: In toolbox.cpp, Advantra_plugin.cpp I made #include “v3d_message.h” to #include "../../../../v3d_external/v3d_main/basic_c_fun/v3d_message.h"
+         * Error is still occurring
+         * Add -IC:\---> up to basic c_fun into makefile - still figuring this out
+
+**Notes on Jovo's Paper**
+
+
