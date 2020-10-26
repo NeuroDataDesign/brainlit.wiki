@@ -10,7 +10,7 @@ Steps:
 
 - This function will automatically save a `.swc` file in the same folder that the calling script is located in. Check there for output.
 
-- I wrote a `.swc` unpacker to read in the output and convert it to an Nx3 `numpy` array, where each row corresponds to an `x,y,z` of a foreground label.
+- I wrote a `.swc` unpacker to read in the output and convert it to an Nx3 `numpy` array, where each row corresponds to an `x,y,z` of an output label.
 
 - I then plotted these labels in napari, overlaid on top of the original image:
 
