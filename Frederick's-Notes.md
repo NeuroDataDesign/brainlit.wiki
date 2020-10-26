@@ -1,5 +1,23 @@
 # Running Algorithms
 
+# 10/24/2020 - Ran APP2 on the testing data
+
+Steps:
+
+- Save the data as a `.tif` file.
+
+- Run the line `runVaa3dPlugin(inFile=img_name, pluginName="Vaa3D_Neuron2", funcName="app2")` to perform APP2, where `img_name` is the name of the `.tif` file.
+
+- This function will automatically save a `.swc` file in the same folder that the calling script is located in. Check there for output.
+
+- I wrote a `.swc` unpacker to read in the output and convert it to an Nx3 `numpy` array, where each row corresponds to an `x,y,z` of a foreground label.
+
+- I then plotted these labels in napari, overlaid on top of the original image:
+
+[![app2-demo-run.png](https://i.postimg.cc/G2NPGn6r/app2-demo-run.png)](https://postimg.cc/MM7jJNWr)
+
+We can see that for some reason, the labels appear to be rotated 90 degrees, or flipped along an axis. I'm not certain why this is the case, perhaps something went wrong with the `.tif` file saving, or an axis got flipped when generating the `.swc` file, I'm not sure. I will continue to debug this.
+
 ## 10/22/2020 - Converting to `.tif` files
 
 [scikit-image imsave](https://scikit-image.org/docs/dev/api/skimage.io.html#skimage.io.imsave)
