@@ -73,4 +73,4 @@ https://docs.google.com/document/d/1AUItU_9Jz7hPW7nAraoDzFMputQDdXSnx9vnfS5nnFw/
 
 **Notes on 2 Papers **
 
-https://docs.google.com/document/d/1zeC4O17UBtYuPDIB4qAXq-x
+https://docs.google.com/document/d/1zeC4O17UBtYuPDIB4qAXq-xqwEiyc20dzeUC2Qzr3Cc/edit?usp=sharing
