@@ -4,6 +4,7 @@
 
 [scikit-image imsave](https://scikit-image.org/docs/dev/api/skimage.io.html#skimage.io.imsave)
 
+Running the line `io.imsave(fname,img)` with a `fname` that ends with "`.tif`" will save the image data array `img` as a `.tif.` file.
 ## 10/17/2020 - Vaa3D - ongoing
 
 Vaa3D is an application built in C++ that can perform neuron tracing and segmentation on input image files. However, since we are downloading brains from an Amazon S3 instance, using the application locally proves to be a challenge. As such, I am resorting to using a Python Wrapper for Vaa3D so that we can run the plugin via a Python script.
