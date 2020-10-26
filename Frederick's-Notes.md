@@ -1,6 +1,6 @@
 # Running Algorithms
 
-## 10/20/2020 - Converting to `.tif` files
+## 10/22/2020 - Converting to `.tif` files
 
 [scikit-image imsave](https://scikit-image.org/docs/dev/api/skimage.io.html#skimage.io.imsave)
 
