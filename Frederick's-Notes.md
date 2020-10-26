@@ -47,13 +47,23 @@ Vaa3D is an application built in C++ that can perform neuron tracing and segment
   Note that the highlighted portion is a user input.
 ## 10/07/2020 - Plotting Segmentation Labels with Napari:
 
+- The following line transforms the label outputs into a format that can be plotted using napari: 
+
+  `labels_plot = np.transpose(np.nonzero(labels))`
+
 Otsu Segmentation:
 
 [![otsu-labels-napari3.png](https://i.postimg.cc/tgGKg6G7/otsu-labels-napari3.png)](https://postimg.cc/JsK66GnW)
 
-- The following line transforms the label outputs into a format that can be plotted using napari: 
+FMM Segmentation:
 
-  `labels_plot = np.transpose(np.nonzero(labels))`
+[![fm-labels-napari.png](https://i.postimg.cc/7hv8HVSV/fm-labels-napari.png)](https://postimg.cc/VrFH4XGr)
+
+GMM Segmentation:
+
+[![gmm-labels-napari.png](https://i.postimg.cc/V6f07qJK/gmm-labels-napari.png)](https://postimg.cc/7CRLhTMz)
+
+We can see that the Otsu segmentation creates a very accurate representation of the original neuron but is perhaps an underestimate. FM is an extreme underestimate and only captures the cell body, while GMM captures too much of the random noise in the image.
 
 ## 10/01/2020 - Plotting Segmentation Labels in matplotlib3D:
 
