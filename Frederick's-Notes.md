@@ -1,6 +1,6 @@
 # Running Algorithms
 
-# 10/24/2020 - Ran APP2 on the testing data
+## 10/24/2020 - Ran APP2 on the demo data
 
 Steps:
 
