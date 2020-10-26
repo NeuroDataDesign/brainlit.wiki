@@ -1,5 +1,14 @@
 # This is Chenyang's notes for issue #120.
 
+
+***
+
+## 2D version of groundtruth:
+
+
+
+***
+
 ## Data used: [neuroproof_examples](https://github.com/janelia-flyem/neuroproof_examples/tree/master/validation_sample)
 
 ### (i) [Training data](https://github.com/janelia-flyem/neuroproof_examples/tree/master/validation_sample): size 520\*520*520 (with groundtruth)
