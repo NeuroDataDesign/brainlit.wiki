@@ -3,8 +3,47 @@
 
 ***
 
-## 2D version of groundtruth:
+## 2D (xy-axis) version of groundtruth (z 0~249):
 
+### z=10
+
+![z=10](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/groundtruth1.png)
+
+### z=125
+
+![z=125](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/groundtruth2.png)
+
+### z=240
+
+![z=240](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/groundtruth3.png)
+
+## 2D (xy-axis) version of inference results (z 0~249):
+
+### z=10
+
+![z=10](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/sample_result1.png)
+
+### z=125
+
+![z=125](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/sample_result2.png)
+
+### z=240
+
+![z=240](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/sample_result3.png)
+
+## 2D (xy-axis) version of provided results (z 0~249):
+
+### z=10
+
+![z=10](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/default_result1.png)
+
+### z=125
+
+![z=125](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/default_result2.png)
+
+### z=240
+
+![z=240](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/default_result3.png)
 
 
 ***
