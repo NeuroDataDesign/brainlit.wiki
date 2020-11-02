@@ -4,6 +4,7 @@
 
 I did some more investigating to see how the labels were oriented. I tried swapping the different axes, it worked to some extent to orient but it did not solve the problem. It appears the labels are flipped along y=x, the following image is of the original labels rotated to depict a line of symmetry:
 
+[![labels-flipped-2.png](https://i.postimg.cc/XNmXLC6Q/labels-flipped-2.png)](https://postimg.cc/Bt5qQt6K)
 
 ## 10/24/2020 - Ran APP2 on the demo data
 
