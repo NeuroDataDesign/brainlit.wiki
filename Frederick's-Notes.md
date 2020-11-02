@@ -6,6 +6,11 @@ I did some more investigating to see how the labels were oriented. I tried swapp
 
 [![labels-flipped-2.png](https://i.postimg.cc/XNmXLC6Q/labels-flipped-2.png)](https://postimg.cc/Bt5qQt6K)
 
+[![labels-flipped-3.png](https://i.postimg.cc/Jn1pDrLZ/labels-flipped-3.png)](https://postimg.cc/xk4vBSq1)
+
+The latter is a more detailed image at different angles. The "additive" color filter is also used so the original image can be more visible underneath. The center image has 4 red dots to act as visual landmarks to show that this is indeed flipped. The cyan lines are the "plane of symmetry" that is observed.
+
+
 The current version of the script is uploaded to [this folder on the /frederick branch](https://github.com/NeuroDataDesign/brainlit/tree/frederick/brainlit/algorithms/vaa3d).
 
 ## 10/24/2020 - Ran APP2 on the demo data
