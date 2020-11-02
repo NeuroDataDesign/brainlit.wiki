@@ -74,3 +74,6 @@ https://docs.google.com/document/d/1AUItU_9Jz7hPW7nAraoDzFMputQDdXSnx9vnfS5nnFw/
 **Notes on 2 Papers **
 
 https://docs.google.com/document/d/1zeC4O17UBtYuPDIB4qAXq-xqwEiyc20dzeUC2Qzr3Cc/edit?usp=sharing
+
+# Week of 10/26/20
+1) Main challenges with implementing the C++ Vaa3D Plugin from Issue #119: Sequential Monte Carlo Paper
