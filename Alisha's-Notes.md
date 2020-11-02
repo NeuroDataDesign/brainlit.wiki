@@ -144,5 +144,23 @@ Main Challenges + Recommendations:
 * Unable to understand and debug errors - unsure where to pinpoint errors in code provided/on Windows system (Note: someone with C++/C++ plugin experience may be able to solve these issues)
 * Providing documentation on build, including versions and common errors, would be helpful when this project is picked up in the future
 
+**Microsoft InnerEye - Setup and Basic HelloWorld segmentation model **
 
+Setup and running HelloWorld: Followed instructions on Microsoft InnerEye README.md and was able to do so without errors/no need for extra documentation
+
+HelloWorld segmentation model: https://docs.google.com/document/d/1BujuQrtGIxCz05jIofPw_jmeiL4jQsGeTjCgiAflFSQ/edit?usp=sharing
+
+**AzureML documentation exploration**
+
+**Microsoft Inner Eye Notes**
+
+Important Categories:
+ * Setting up your environment - done
+ * Training a Hello World segmentation model - done
+ * Setting up Azure Machine Learning - work through next week
+ * Creating a dataset - work through next week
+ * Building models in Azure ML - work through next week
+ * Sample Segmentation and Classification tasks - work through next week
+ * Debugging and monitoring models - read
+ * Model diagnostics - read
  
