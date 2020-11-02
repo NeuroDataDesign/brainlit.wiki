@@ -71,12 +71,12 @@ https://docs.google.com/document/d/1AUItU_9Jz7hPW7nAraoDzFMputQDdXSnx9vnfS5nnFw/
 
 # Week of 10/19/20
 
-**Notes on 2 Papers **
+**Notes on 2 Papers**
 
 https://docs.google.com/document/d/1zeC4O17UBtYuPDIB4qAXq-xqwEiyc20dzeUC2Qzr3Cc/edit?usp=sharing
 
 # Week of 10/26/20
-** Progress & main challenges with implementing the C++ Vaa3D Plugin from Issue #119: Sequential Monte Carlo Paper **
+**Progress & main challenges with implementing the C++ Vaa3D Plugin from Issue #119: Sequential Monte Carlo Paper**
 
 Troubleshooting Progress:
 * Cmake - make output
