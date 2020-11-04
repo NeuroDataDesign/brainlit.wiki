@@ -1,5 +1,9 @@
 # Running Algorithms
 
+## 11/4/2020 - Fixing the label orientation issue
+
+After preliminary investigation and some advice from Bijan, I was able to fix the label flipping issue. To correct the transpose, I read in the data in the order `[z,y,x]` instead of `[x,y,z]`. This flipped the labels along the x=z plane, so the labels are now correctly aligned with the image.
+
 ## 10/31/2020 - Investigating label orientation issue
 
 I did some more investigating to see how the labels were oriented. I tried swapping the different axes, it worked to some extent to orient but it did not solve the problem. It appears the labels are flipped along y=x, the following image is of the original labels rotated to depict a line of symmetry:
