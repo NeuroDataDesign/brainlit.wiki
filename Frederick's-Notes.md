@@ -6,6 +6,11 @@ Based on the V3D paper, there exists a Significant Spatial Distance metric for c
 
 I found a [forum post](https://www.nitrc.org/forum/forum.php?thread_id=8907&forum_id=1553) that linked me to the original source code of SD and SSD metrics located in a 'v3d_external' repository that is under the Vaa3D repository: [neuron_sim_scores sourcecode](https://github.com/Vaa3D/v3d_external/blob/master/v3d_main/neuron_editing/neuron_sim_scores.cpp). I am unsure if this is included in the Vaa3D release versions, or if this is only a code repository for older versions.
 
+### What's available in Vaa3D:
+
+- `plugins/neuron_utilities/neuron_distance` computes the "distance between two neurons. Distance is defined as the average distance among all nearest pairs in two neurons"
+   - Function is also located under `plugins/neuron_toolbox/neuron_distance` as `neuron_dist`
+
 ## 11/7/2020 - Skeletonization using skimage.morphology.skeletonize_3d
 
 It is necessary to skeletonize the labels to have a better comparison with the consensus ground truth dataset. I reformatted our data and managed to get `skimage.morphology.skeletonize_3d` to run and skeletonize the testing labels.
