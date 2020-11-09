@@ -1,5 +1,11 @@
 # Running Algorithms
 
+## 11/9/2020 - SD and SSD metrics
+
+Based on the V3D paper, there exists a Significant Spatial Distance metric for comparing neuron reconstruction similarity. I was unable to find the original V3D software, it may be deprecated.
+
+I found a [forum post](https://www.nitrc.org/forum/forum.php?thread_id=8907&forum_id=1553) that linked me to the original source code of SD and SSD metrics located [in the Vaa3D repository](https://github.com/Vaa3D/v3d_external/blob/master/v3d_main/neuron_editing/neuron_sim_scores.cpp). I am unsure if this is included in the Vaa3D release versions, or if this is only a code repository for older versions.
+
 ## 11/7/2020 - Skeletonization using skimage.morphology.skeletonize_3d
 
 It is necessary to skeletonize the labels to have a better comparison with the consensus ground truth dataset. I reformatted our data and managed to get `skimage.morphology.skeletonize_3d` to run and skeletonize the testing labels.
@@ -8,9 +14,9 @@ It is necessary to skeletonize the labels to have a better comparison with the c
 
 Note that the skeletonization looks messy possibly due to resolution. We have a very obvious "staircase" effect, where we can see breaks in the pixels when attempting to trace a curve. This is unlikely to be an issue for higher resolution data.
 
-## 11/4/2020 - Fixing the label orientation issue
+## 11/4/2020 - Fixing the label orientation (flipping) issue
 
-After preliminary investigation and some advice from Bijan, I was able to fix the label flipping issue. To correct the transpose, I read in the data in the order `[z,y,x]` instead of `[x,y,z]`. This flipped the labels along the x=z plane, so the labels are now correctly aligned with the image.
+After preliminary investigation and some advice from Bijan, I was able to fix the label flipping issue. To correct the transpose, I read in the data in the order `[z,y,x]` instead of `[x,y,z]`. This flipped the labels along the x=z plane, so the labels are now correctly aligned with the image. I believe this was a byproduct of running Vaa3D, perhaps the coordinates are oriented differently in the actual software.
 
 [![labels-fixed-1.png](https://i.postimg.cc/mk0ZJf0W/labels-fixed-1.png)](https://postimg.cc/Mfm8f469)
 
