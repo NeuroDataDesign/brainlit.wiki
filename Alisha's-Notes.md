@@ -163,4 +163,9 @@ Important Categories:
  * Sample Segmentation and Classification tasks - work through next week
  * Debugging and monitoring models - read
  * Model diagnostics - read
+
+# Week of 11/02/20
+
+https://docs.google.com/document/d/1tidxbeBUsHunTU2fb_YvUmpchPZr18TX4K23Xecct14/edit?usp=sharing
+
  
