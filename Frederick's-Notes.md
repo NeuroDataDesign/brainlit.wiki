@@ -1,8 +1,18 @@
 # Running Algorithms
 
+## 11/7/2020 - Skeletonization using skimage.morphology.skeletonize_3d
+
+It is necessary to skeletonize the labels to have a better comparison with the consensus ground truth dataset. I reformatted our data and managed to get `skimage.morphology.skeletonize_3d` to run and skeletonize the testing labels.
+
+[![labels-skeletonized-1.png](https://i.postimg.cc/52mYYyhH/labels-skeletonized-1.png)](https://postimg.cc/qNzMWJM0)
+
+Note that the skeletonization looks messy possibly due to resolution. We have a very obvious "staircase" effect, where we can see breaks in the pixels when attempting to trace a curve. This is unlikely to be an issue for higher resolution data.
+
 ## 11/4/2020 - Fixing the label orientation issue
 
 After preliminary investigation and some advice from Bijan, I was able to fix the label flipping issue. To correct the transpose, I read in the data in the order `[z,y,x]` instead of `[x,y,z]`. This flipped the labels along the x=z plane, so the labels are now correctly aligned with the image.
+
+[![labels-fixed-1.png](https://i.postimg.cc/mk0ZJf0W/labels-fixed-1.png)](https://postimg.cc/Mfm8f469)
 
 ## 10/31/2020 - Investigating label orientation issue
 
