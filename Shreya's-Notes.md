@@ -159,6 +159,10 @@ To convert traces into image segmentations:
 * We fill in voxels within 1µm of previously filled voxels
 
 
+## Common Errors Encountered
+
+When attempting to read the benchmarking_data, I recieved a UnicodeDecodeError that said that charmap couldn't decode a character. This was occurring because I downloaded the benchmarking data from OneDrive in pieces, which apparently has a different encoding than if you download the data all at once. To resolve the error, I downloaded all the data at once in a large zip file.
+
  
  
  
