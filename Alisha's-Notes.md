@@ -181,7 +181,7 @@ Meetings to set up AzureML:
 
 InnerEye Setup process doc:
 
-[Week of 11/09/20 InnerEye Document here](https://docs.google.com/document/d/1umbTGgFYSyExWGn5q29Wy1Yux9Durz6gZACJFnc2Dt4/edit?usp=sharing)
+* [Week of 11/09/20 InnerEye Document here](https://docs.google.com/document/d/1umbTGgFYSyExWGn5q29Wy1Yux9Durz6gZACJFnc2Dt4/edit?usp=sharing)
 
 Lesson 1.1 from Andrew Ng's ML course: 
 * [1.1 Quiz Screenshot](https://docs.google.com/document/d/1PnYrDquTXbtTEmQLjhJL9RTekeeVfmOJS2-ttwYHxXM/edit?usp=sharing)
