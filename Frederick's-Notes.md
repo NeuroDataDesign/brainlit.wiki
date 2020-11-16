@@ -78,7 +78,7 @@ Steps:
 
 - Run the line `runVaa3dPlugin(inFile=img_name, pluginName="Vaa3D_Neuron2", funcName="app2")` to perform APP2, where `img_name` is the name of the `.tif` file.
 
-- This function will automatically save a `.swc` file in the same folder that the calling script is located in. Check there for output. 
+- This function will automatically save a `.swc` file in the same folder that the original input image file is located in. Check there for output. 
 
 - I wrote a `.swc` unpacker to read in the output and convert it to an Nx3 `numpy` array, where each row corresponds to an `x,y,z` of an output label. Napari can use this numpy array format to plot the labels, and I believe the coordinate list is a consistent format that can be used for other algorithms. 
 
