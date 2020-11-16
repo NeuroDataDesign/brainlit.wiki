@@ -20,7 +20,7 @@ Based on the V3D paper, there exists a Significant Spatial Distance metric for c
 
 I found a [forum post](https://www.nitrc.org/forum/forum.php?thread_id=8907&forum_id=1553) that linked me to the original source code of SD and SSD metrics located in a 'v3d_external' repository that is under the Vaa3D repository: [neuron_sim_scores sourcecode](https://github.com/Vaa3D/v3d_external/blob/master/v3d_main/neuron_editing/neuron_sim_scores.cpp). I am unsure if this is included in the Vaa3D release versions, or if this is only a code repository for older versions.
 
-Additionally, according to (this forum post)[https://www.nitrc.org/forum/message.php?msg_id=2866] regarding the old V3D, if 2 neurons are loaded simultaneously in the 3D viewer, then one can calculate the SSD between them. I am not sure if this option is still supported in Vaa3D.
+Additionally, according to [this other forum post](https://www.nitrc.org/forum/message.php?msg_id=2866) regarding the old V3D, if 2 neurons are loaded simultaneously in the 3D viewer, then one can calculate the SSD between them. I am not sure if this option is still supported in Vaa3D.
 
 ### What's available in Vaa3D:
 
