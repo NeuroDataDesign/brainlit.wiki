@@ -3,9 +3,12 @@
 # 11/16/2020 - APP2 on Mouselight Benchmarking Data
 
 File loaded: `benchmarking_datasets_test_6-gfp.tif`
+
 Settings:
 - Default
+
 Result:
+
 [![benchmark-6-app2-bgthresh10.png](https://i.postimg.cc/2ygZsFQW/benchmark-6-app2-bgthresh10.png)](https://postimg.cc/m1NkM96Z)
 
 
