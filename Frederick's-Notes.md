@@ -1,15 +1,30 @@
 # Running Algorithms
 
+# 11/15/2020 - Correction on APP2 labels
+
+When running APP2, there are actually ***2 `.swc` files that are generated***:
+- File(1): `brain1_demo_segments.tif_ini.swc`
+- File(2): `brain1_demo_segments.tif_x82_y69_z74_app2.swc`
+
+The one that has a coordinate in the filename (such as "_x82_y69_z74_app2") is a sparsely labeled file that looks akin to manually labeled traces. The coordinate in the filename corresponds to the soma, which is the first coordinate of the trace. The only way I was able to tell that this is the true output file is because there is a command prompt line that details the output when the tracing algorithm is ran through the Vaa3D application. I verified the output file is the same when the algorithm is run from the Python Wrapper. 
+
+[![labels-sparse-app2.png](https://i.postimg.cc/L5YksB7X/labels-sparse-app2.png)](https://postimg.cc/kRCR1873)
+
+I am unsure what the difference between the two `.swc` files are. I believe File(1) is an intermediate setup step, hence the "_ini" extension in the title.
+
 ## 11/9/2020 - SD and SSD metrics
 
 Based on the V3D paper, there exists a Significant Spatial Distance metric for comparing neuron reconstruction similarity. I was unable to find the original V3D software, it may be deprecated.
 
 I found a [forum post](https://www.nitrc.org/forum/forum.php?thread_id=8907&forum_id=1553) that linked me to the original source code of SD and SSD metrics located in a 'v3d_external' repository that is under the Vaa3D repository: [neuron_sim_scores sourcecode](https://github.com/Vaa3D/v3d_external/blob/master/v3d_main/neuron_editing/neuron_sim_scores.cpp). I am unsure if this is included in the Vaa3D release versions, or if this is only a code repository for older versions.
 
+Additionally, according to (this forum post)[https://www.nitrc.org/forum/message.php?msg_id=2866] regarding the old V3D, if 2 neurons are loaded simultaneously in the 3D viewer, then one can calculate the SSD between them. I am not sure if this option is still supported in Vaa3D.
+
 ### What's available in Vaa3D:
 
 - `plugins/neuron_utilities/neuron_distance` computes the "distance between two neurons. Distance is defined as the average distance among all nearest pairs in two neurons"
    - Function is also located under `plugins/neuron_toolbox/neuron_distance` as `neuron_dist`
+
 
 ## 11/7/2020 - Skeletonization using skimage.morphology.skeletonize_3d
 
