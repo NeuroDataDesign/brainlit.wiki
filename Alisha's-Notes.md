@@ -168,4 +168,21 @@ Important Categories:
 
 https://docs.google.com/document/d/1tidxbeBUsHunTU2fb_YvUmpchPZr18TX4K23Xecct14/edit?usp=sharing
 
- 
+# Week of 11/09/20
+
+Meetings to set up AzureML:
+
+* [Meeting Notes - Microsoft Meeting/follow up with Tommy + Bijan](https://docs.google.com/document/d/1hDFDPms0-GugpuZYWyw9eMCz9MiXwaVoVXv1sv6XpZM/edit?usp=sharing)
+* [Meeting Notes - Meeting with Brad/follow up with Tommy](https://docs.google.com/document/d/1pjvARDCVTd0TzlWPkE3QzPUostnXT2SS4wPCV65XX4M/edit?usp=sharing)
+* Email Questions on InnerEye: 
+  1) How can I better understand the information provided by the output files of the InnerEye models (for the sample segmentation task)?
+  2) I am running into checkpoint file issues when I try to run the sample task locally, and issues with identifying my compute cluster when I try to run the sample task on AzureML. 
+  3) I would love to discuss how InnerEye could be used for segmentation on our own neuron image data.
+
+InnerEye Setup process doc:
+
+[Week of 11/09/20 InnerEye Document here](https://docs.google.com/document/d/1umbTGgFYSyExWGn5q29Wy1Yux9Durz6gZACJFnc2Dt4/edit?usp=sharing)
+
+Lesson 1.1 from Andrew Ng's ML course: 
+* [1.1 Quiz Screenshot](https://docs.google.com/document/d/1PnYrDquTXbtTEmQLjhJL9RTekeeVfmOJS2-ttwYHxXM/edit?usp=sharing)
+
