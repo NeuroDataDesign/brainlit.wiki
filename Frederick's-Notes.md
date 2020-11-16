@@ -16,7 +16,7 @@ Settings:
 
 Result:
 
-[![benchmark-6-app2-bgthresh-auto.png](https://i.postimg.cc/0jm9Wpcr/benchmark-6-app2-bgthresh-auto.png)](https://postimg.cc/GTL09s01)
+[![benchmark-6-app2-bgthresh-auto-detailed.png](https://i.postimg.cc/BQ8N7Lm0/benchmark-6-app2-bgthresh-auto-detailed.png)](https://postimg.cc/D8Tq8ZVj)
 
 NOTE: I had to do this manually through the application. The Python Wrapper does not allow for parameter tuning. 
 
