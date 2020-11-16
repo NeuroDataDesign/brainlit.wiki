@@ -15,6 +15,7 @@ Settings:
 - Default, Background Threshold -1 (Auto-thresholding)
 
 Result:
+
 [![benchmark-6-app2-bgthresh-auto.png](https://i.postimg.cc/0jm9Wpcr/benchmark-6-app2-bgthresh-auto.png)](https://postimg.cc/GTL09s01)
 
 # 11/15/2020 - Correction on APP2 labels
