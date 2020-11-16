@@ -12,7 +12,7 @@ The one that has a coordinate in the filename (such as "_x82_y69_z74_app2") is a
 
 I am unsure what the difference between the two `.swc` files are. I believe File(1) is an intermediate setup step, hence the "_ini" extension in the title.
 
-Additionally, the skeletonization process is no longer required, as these labels are sparse enough (265 dots as opposed to 200000) that they are comparable to manual traces. 
+Additionally, the skeletonization process is no longer required, as these labels are sparse enough (265 dots as opposed to 200000) that they are comparable to manual traces. The original APP2 paper's skeletonization process is also poorly documented, but it appears to also be purely visual, and will unlikely yield a result for a trace even if I was to find the function that created the skeletons. I will consult with Tommy about if these labels look fine to go ahead for distance metric computations.
 
 ## 11/9/2020 - SD and SSD metrics
 
