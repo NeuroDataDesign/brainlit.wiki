@@ -3,6 +3,17 @@
 
 ***
 
+## inference with tutorial image:
+![inf_tutor](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/inf_tutorial.png)
+
+## inference with validation image:
+![inf_val](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/inf_validation.png)
+
+## inference with test image:
+![inf_test](https://github.com/NeuroDataDesign/brainlit/blob/lcy/docs/notebooks/notes/inf_test.png)
+
+***
+
 ## 2D (xy-axis) version of groundtruth (z 0~249):
 
 ### z=10
