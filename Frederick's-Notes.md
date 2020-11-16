@@ -12,6 +12,8 @@ The one that has a coordinate in the filename (such as "_x82_y69_z74_app2") is a
 
 I am unsure what the difference between the two `.swc` files are. I believe File(1) is an intermediate setup step, hence the "_ini" extension in the title.
 
+Additionally, the skeletonization process is no longer required, as these labels are sparse enough (265 dots as opposed to 200000) that they are comparable to manual traces. 
+
 ## 11/9/2020 - SD and SSD metrics
 
 Based on the V3D paper, there exists a Significant Spatial Distance metric for comparing neuron reconstruction similarity. I was unable to find the original V3D software, it may be deprecated.
