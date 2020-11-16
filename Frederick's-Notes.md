@@ -10,7 +10,9 @@ The one that has a coordinate in the filename (such as "_x82_y69_z74_app2") is a
 
 [![labels-sparse-app2.png](https://i.postimg.cc/L5YksB7X/labels-sparse-app2.png)](https://postimg.cc/kRCR1873)
 
-I am unsure what the difference between the two `.swc` files are. I believe File(1) is an intermediate setup step, hence the "_ini" extension in the title. To get the second file, the option "GSDT" must be ticked on when running APP2. The option should be on by default, but if it is not, it may be necessary to run the algorithm through the application instead of the wrapper as the wrapper does not allow for additional arguments. 
+I am unsure what the difference between the two `.swc` files are. I believe File(1) is an intermediate setup step, hence the "_ini" extension in the title. 
+
+The APP2 algorithm also has 2 versions, one with GSDT (GWDT) and one without. The proper algorithm run requires that GSDT be selected, however there is no way to do so in the Python Wrapper. The option is ticked on by default, but if not, it is likely that the algorithm must be run using the application.
 
 Additionally, the skeletonization process is no longer required, as these labels are sparse enough (265 dots as opposed to 200000) that they are comparable to manual traces. The original APP2 paper's skeletonization process is also poorly documented, but it appears to also be purely visual, and will unlikely yield a result for a trace even if I was to find the function that created the skeletons. I will consult with Tommy about if these labels look fine to go ahead for distance metric computations.
 
