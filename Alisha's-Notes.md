@@ -186,3 +186,9 @@ InnerEye Setup process doc:
 Lesson 1.1 from Andrew Ng's ML course: 
 * [1.1 Quiz Screenshot](https://docs.google.com/document/d/1PnYrDquTXbtTEmQLjhJL9RTekeeVfmOJS2-ttwYHxXM/edit?usp=sharing)
 
+# Week of 11/16/20
+
+1) Azure account screenshot
+2) Notes on online InnerEye event
+3) Notes on meeting with Jacopo
+
