@@ -1,5 +1,25 @@
 # Running Algorithms
 
+# 11/29/2020 - APP2 Batch Test
+
+I batch tested the APP2 algorithm on the test_gfp benchmarking data. Some of the images ran quite well, although the segmentation is somewhat inaccurate. My plan is to run DDIV and SSD on these images and compare to the ground truth for some data:
+
+test_15-gfp.tif:
+
+[![test_gfp15_APP2.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/brainlit/algorithms/vaa3d/pictures/app2_on_benchmark/batchtest_results/test_gfp15_APP2.png)]
+
+test_21-gfp.tif
+
+[![test_gfp21_APP2.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/brainlit/algorithms/vaa3d/pictures/app2_on_benchmark/batchtest_results/test_gfp21_APP2.png)]
+
+Other images had some problems, particularly ones with a lot of background noise. Here is an example:
+
+test_11-gfp.tif
+
+[![test_gfp11_APP2.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/brainlit/algorithms/vaa3d/pictures/app2_on_benchmark/batchtest_results/test_gfp11_APP2.png)]
+
+For these, I may need to threshold them differently, however the current Vaa3D wrapper that I am using is unable to feed command line parameters to Vaa3D. I will investigate how I can do this in an efficient manner.
+
 # 11/16/2020 - APP2 on Mouselight Benchmarking Data
 
 File loaded: `benchmarking_datasets_test_6-gfp.tif`
