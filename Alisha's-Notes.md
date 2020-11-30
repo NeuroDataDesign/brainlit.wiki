@@ -191,4 +191,5 @@ Lesson 1.1 from Andrew Ng's ML course:
 1) Azure account screenshot
 2) Notes on online InnerEye event
 3) Notes on meeting with Jacopo
+   * https://docs.google.com/document/d/1btJBsY2BVGiSBMM9dj9nS8RnlOcP8XDyojNuXNYpFEY/edit?usp=sharing
 
