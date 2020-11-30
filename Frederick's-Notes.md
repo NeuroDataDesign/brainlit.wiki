@@ -1,5 +1,11 @@
 # Running Algorithms
 
+# 11/29/2020 - Trying DDIV and SSD from Tommy's code
+
+The plan was to load ground truth (GT) labels for images that ran well, and run DDIV/SSD metrics on them, however I encountered a bug with loading the labels:
+
+![test_gfp15_GTLabels_bug.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/brainlit/algorithms/vaa3d/pictures/app2_on_benchmark/batchtest_results/test_gfp15_GTLabels_bug.png)
+
 # 11/28/2020 - APP2 Batch Test
 
 I batch tested the APP2 algorithm on the test_gfp benchmarking data. Some of the images ran quite well, although the segmentation is somewhat inaccurate. My plan is to run DDIV and SSD on these images and compare to the ground truth for some data:
