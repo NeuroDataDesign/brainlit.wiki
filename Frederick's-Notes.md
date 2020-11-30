@@ -1,6 +1,6 @@
 # Running Algorithms
 
-# 11/29/2020 - APP2 Batch Test
+# 11/28/2020 - APP2 Batch Test
 
 I batch tested the APP2 algorithm on the test_gfp benchmarking data. Some of the images ran quite well, although the segmentation is somewhat inaccurate. My plan is to run DDIV and SSD on these images and compare to the ground truth for some data:
 
