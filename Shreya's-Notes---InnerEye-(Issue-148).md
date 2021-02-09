@@ -1,4 +1,4 @@
-**1/31/21 - Met with Alisha and Jacopo to discuss Alisha's progress with the issue this past fall**
+## **1/31/21 - Met with Alisha and Jacopo to discuss Alisha's progress with the issue this past fall**
 - Her first step was to email someone (_contact info pending_) to gain access to a JHU azure account
 - After this, Alisha followed the [Getting Started](https://github.com/microsoft/InnerEye-DeepLearning#getting-started) portion of the InnerEye wiki and set up the HelloWorld Module
 - For more context on the above, she ran through (1) [Setting up your environment](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/environment.md), (2) [Training a HelloWorld segmentation model](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/hello_world_model.md), and (3) [How to set up Azure Machine Learning for InnerEye](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/setting_up_aml.md)
@@ -15,4 +15,34 @@ For our longer term goals:
 - If segmentation/classification performance on the brainlit benchmarking data is not great because it is a difficult transfer learning task, we can test InnerEye on other potential datasets. (This could include brain1/2/3 and data that isn't MouseLight data)
 - Lastly, if manually uploading the benchmarking data and/or porting the data from AWS does not seem feasible, we can can shift gears and work on making the CloudVolume package compatible with Azure, as detailed by this [issue](https://github.com/seung-lab/cloud-volume/issues/382). We could then use CloudVolume to preprocess and upload the MouseLight data directly to Azure and run InnerEye from there.
 
+
+
+## **2/9/21 - Pro/Con list for 3 data methods**
+
+**Method 1: Copying/mirroring data from S3 to Azure using [rclone]( https://rclone.org/)**
+
+Pros:
+- Suggested by WeiWei Yang from MSR - it seems she got something similar to work successfully
+- Wouldn't require moving the data from S3
+
+Cons: 
+- Data needs to be converted from .tif to NIFTI
+
+**Method 2: Running scripts on Azure that reference the data in S3**
+
+Pros:
+- Wouldn't require moving the data from S3
+
+Cons:
+- It's unclear what steps to take to achieve this
+- Data needs to be converted from .tif to NIFTI
+
+**Method 3: Directly uploading data to Azure**
+
+Pros:
+- InnerEye models are more likely to work if data is stored directly on Azure  
+
+Cons:
+- Need to PR Azure-compatibility into CloudVolume based on this [issue](https://github.com/seung-lab/cloud-volume/issues/382)
+- Data needs to be converted from .tif to NIFTI
 
