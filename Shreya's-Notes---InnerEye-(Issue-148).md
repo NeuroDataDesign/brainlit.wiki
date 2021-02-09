@@ -1,6 +1,6 @@
 **1/31/21 - Met with Alisha and Jacopo to discuss Alisha's progress with the issue this past fall**
 - Her first step was to email someone (_contact info pending_) to gain access to a JHU azure account
-- After this, Alisha followed the [Getting Started](https://github.com/neurodata/brainlit/issues/148) portion of the InnerEye wiki and set up the HelloWorld Module
+- After this, Alisha followed the [Getting Started](https://github.com/microsoft/InnerEye-DeepLearning#getting-started) portion of the InnerEye wiki and set up the HelloWorld Module
 - For more context on the above, she ran through (1) [Setting up your environment](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/environment.md), (2) [Training a HelloWorld segmentation model](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/hello_world_model.md), and (3) [How to set up Azure Machine Learning for InnerEye](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/setting_up_aml.md)
 - She then followed the [Lung Segmentation Task](https://github.com/microsoft/InnerEye-DeepLearning/blob/main/docs/setting_up_aml.md) 
 
