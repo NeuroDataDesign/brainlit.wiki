@@ -1,5 +1,26 @@
 # Running Algorithms
 
+# 2/10/2020 - APP2 Results
+
+The detailed analysis of the results on non-soma containing images can be found [my notebook for Sprint 1.](https://nbviewer.jupyter.org/github/NeuroDataDesign/brainlit/blob/frederick/docs/experiments/vaa3d_app2/vaa3d_app2.ipynb
+)
+Overall, APP2 has poor performance in the absence of a defined source, such as a soma. The algorithm was designed with a single-source approach in mind, so it is expected that there would be poor performance in images without defined sources. However, we must verify whether or not the shortcomings are a result of image characteristics or an issue with the imaging modality we are working with (Janelia's Mouselight scanners). 
+
+To test this, I ran APP2 on 2 brains where somas were present, pulled from the AWS S3 instance hosting mouselight data. I then ran APP2 locally, and displayed the results in Napari. For a numerical analysis, I performed a 1-way SSD that checked whether or not the ground truth was contained within the trace. Although this relationship seems flipped, our ground truth is a manual trace that is much sparser and more incomplete than what APP2 generates, as the ground truth focuses only on axonal voxels. As such, the 1-way SSD comparing ground truth to the APP2 trace will give an assessment of how accurate APP2 is in reproducing the ground truth, even though it traces beyond the scope of the ground truth.
+
+We found that the results for APP2 on soma-containing images were much more promising than the initial tests on benchmarking data. These images were pulled from the AWS S3 instance with a voxel radius of 180 (diameter 360).
+
+![brain1_seg_app2_somatest.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/docs/experiments/vaa3d_app2/brain1_seg_app2_somatest.png)
+![brain2_seg_app2_somatest.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/docs/experiments/vaa3d_app2/brain2_seg_app2_somatest.png)
+
+For brain1 and brain2, we obtained a 1-way SSD score of 28.47 and 27.15 respectively, which is in the range of the lowest SSD scores from the benchmarking dataset. Additionally, visual fidelity of the trace is quite robust, matching the source image's foreground very closely. This indicates that although APP2 is unusable on mouselight images without somas, it performs adequately on soma-containing mouselight images. 
+
+When testing a larger image of voxel radius 500 (diameter 1000), we run into a bottleneck with the napari viewer software where loading the data and subsequently viewing the data is incredibly slow, preventing detailed visual analysis. Additionally, running APP2 took roughly 45 minutes, so I was only able to run the algorithm for brain1:
+
+![brain1_seg_app2_large_somatest.png](https://github.com/NeuroDataDesign/brainlit/blob/frederick/docs/experiments/vaa3d_app2/brain1_seg_app2_large_somatest.png)
+
+As we can see, the SSD score is even lower than the smaller image run, at 23.41. However, we can see that APP2 also incorporates other soma-like areas into the trace of the neuron, indicating that the algorithm lacks robustness when discerning between neurons. This will become concerning for future work, as our mouselight data contains multiple neurons in the image, indicating a different approach is necessary.
+ 
 # 11/29/2020 - Trying DDIV and SSD from Tommy's code
 
 The plan was to load ground truth (GT) labels for images that ran well, and run DDIV/SSD metrics on them, however I encountered a bug with loading the labels:
