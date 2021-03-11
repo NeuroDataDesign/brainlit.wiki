@@ -53,3 +53,5 @@ Cons:
 How to create a Linux VM in Azure and run local scripts on it with limited overhead. [HERE](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal?WT.mc_id=UI_empg)
 
 How to create and run experiments in the Azure ML environment. More seamless but with more overhead. [HERE](https://docs.microsoft.com/en-us/azure/machine-learning/concept-compute-instance)
+
+Using AzureML Compute Clusters through local script. [HERE](https://docs.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster?tabs=python)
