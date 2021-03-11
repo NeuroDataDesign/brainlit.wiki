@@ -46,3 +46,10 @@ Cons:
 - Need to PR Azure-compatibility into CloudVolume based on this [issue](https://github.com/seung-lab/cloud-volume/issues/382)
 - Data needs to be converted from .tif to NIFTI
 
+
+
+## **3/9/21 - Helpful Links for Working with Azure**
+
+How to create a Linux VM in Azure and run local scripts on it with limited overhead. [HERE](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal?WT.mc_id=UI_empg)
+
+How to create and run experiments in the Azure ML environment. More seamless but with more overhead. [HERE](https://docs.microsoft.com/en-us/azure/machine-learning/concept-compute-instance)
